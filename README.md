@@ -1,3 +1,3 @@
-# Area
+# IPL score predictor
 
 
